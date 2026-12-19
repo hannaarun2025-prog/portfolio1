@@ -7,10 +7,15 @@ p {
 }
 
 body {
-    background-color: pink;
+    background-color: blue;
+    margin: 0;
 }
 
 .test {
-    background-color: blue;
-    width: 150px height:250px
+    background-color: lightblue;
+    width: 150px;
+    height: 250px;
+    margin-top: 30px;
+    color: red;
+    padding: 30px;
 }
