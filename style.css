@@ -9,3 +9,8 @@ p {
 body {
     background-color: pink;
 }
+
+.test {
+    background-color: blue;
+    width: 150px height:250px
+}
